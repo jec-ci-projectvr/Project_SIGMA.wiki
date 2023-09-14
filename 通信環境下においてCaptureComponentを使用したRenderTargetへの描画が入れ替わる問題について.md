@@ -5,10 +5,12 @@
 ***
 ＜対処法＞
 二つ対処法がある。
-・CaptureComponentをもう一つ持たせるとなぜか一つ目のCaptureComponentの入れ替わりは解消される。
+1. 
+CaptureComponentをもう一つ持たせるとなぜか一つ目のCaptureComponentの入れ替わりは解消される。
 増やしたCaptureComponentの描画結果が入れ替わるようになり、その増やしたカメラを直したかったらさらにカメラを増やせば治る。
 一番最後にあるカメラだけがバグる。生贄のカメラを用意すれば治る方法。謎すぎる(？？？)
-・デフォルト値をクリアして、BeginPlay等や生成時などの初期化時にBluePrintやC++で割り当てる方法。
+2. 
+デフォルト値をクリアして、BeginPlay等や生成時などの初期化時にBluePrintやC++で割り当てる方法。
 この方法が正攻法。参考にしたURL　https://youtu.be/jyNtFxLUXIg?si=-0vTO7f-EpoB699e
 何をしているかというと、IslocalyControlledで現在行っている処理がローカル環境下か(HostならHost、ClientならClientから処理が呼ばれているか)を判定して、
 ローカル環境なら値を設定するようにするというもの。
