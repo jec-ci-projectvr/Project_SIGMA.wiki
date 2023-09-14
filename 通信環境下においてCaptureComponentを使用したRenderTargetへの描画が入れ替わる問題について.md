@@ -14,6 +14,7 @@
 この場合判定が済めばCaptureComponent　からSet Texture Targetを呼び出すだけ。
 参考にした動画ではis Ownerなどもしているが、これは武器クラス越しに操作しているアクターを取得して、それをIslocalyControlledで判定しているため。
 実際に組み込んだBluePrint
+***
 ![Desktop Screenshot 2023 09 14 - 23 53 29 96](https://github.com/jec-ci-projectvr/Project_SIGMA/assets/116783428/cb2a1f86-bf4b-4b90-aef2-1e092efebd33)
 
 `考察`
